@@ -22,3 +22,7 @@ This project predicts house prices using Linear Regression.
 
 - Train-Test Split: 80:20
 
+
+
+## Author 
+Aditya chouhan
